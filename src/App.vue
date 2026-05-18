@@ -105,7 +105,7 @@ function handleSubmit(event) {
     <section class="menu-section" id="menu">
       <div class="section-heading">
         <p class="eyebrow">招牌菜单</p>
-        <h2>熟悉的味道，新的层次。</h2>
+        <h2 class="menu-title">熟悉的味道，新的层次。</h2>
       </div>
       <div class="menu-grid">
         <article v-for="dish in dishes" :key="dish.name" class="dish-card">
